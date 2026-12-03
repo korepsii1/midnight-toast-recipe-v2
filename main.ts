@@ -1,10 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// THE MIDNIGHT S'MORES TOAST — v2 (midnight s'mores: sweet + salty + molten)
-// One slice of bread + 4 pantry ingredients (butter, chocolate chips, mini
-// marshmallows, flaky sea salt). The judge is a hungry late-night food editor:
-// sweet-salty molten at 2am beats v1's bitter, caffeinated "espresso sun".
-// 590 chars, UTF-8, inside the 1-600 gate.
+// THE MIDNIGHT S'MORES TOAST — v2: a s'mores toast for 2am, sweet, salty,
+// and molten all at once. One slice of bread plus four pantry staples —
+// butter, chocolate chips, mini marshmallows, flaky sea salt. The judge is
+// a hungry late-night food editor, so this goes for melted chocolate and
+// charred marshmallow instead of v1's bitter, caffeinated espresso crust.
+// 594 chars, UTF-8, inside the 1-600 gate.
 const recipe = `THE MIDNIGHT S'MORES TOAST
 Butter, chocolate chips, mini marshmallows, flaky sea salt.
 You need: 1 slice thick white bread, 2 tbsp salted butter, 2 tbsp chocolate chips, 2 tbsp mini marshmallows, pinch flaky sea salt.
