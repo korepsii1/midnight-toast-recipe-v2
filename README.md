@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/korepsii1/midnight-toast-recipe-v2/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 [![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/korepsii1/midnight-toast-recipe-v2/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
-The best midnight toast recipe: 1 slice of bread + 4 pantry ingredients.
+A 2am toast that eats like dessert: one slice of bread and four pantry ingredients, built around melted chocolate and torched marshmallow.
 
 `main.ts` writes the entry to `/output/entry.txt` when run with Node 22.
 
